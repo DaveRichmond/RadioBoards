@@ -19,6 +19,9 @@
   #elif defined(ARDUINO_heltec_wifi_lora_32_V3)
     #define RADIO_BOARD_WIFI_LORA32_V3
   
+  #elif defined(ARDUINO_HELTEC_WIFI_LORA_32_V4)
+    #define RADIO_BOARD_WIFI_LORA32_V4
+
   #elif defined(ARDUINO_TTGO_LORA32_V1) || defined(ARDUINO_TTGO_LoRa32_v21new)
     #define RADIO_BOARD_TTGO_LORA32_V1_V21
 
@@ -81,6 +84,9 @@
 
 #elif defined(RADIO_BOARD_WIFI_LORA32_V3)
   #include "maintained/Heltec/WiFi_LoRa32_v3.h"
+
+#elif defined(RADIO_BOARD_WIFI_LORA32_v4)
+  #include "contributed/Heltec/WiFi_LoRa32_v4.h"
 
 #elif defined(RADIO_BOARD_HT_CT62)
   #include "maintained/Heltec/HT-CT62.h"
